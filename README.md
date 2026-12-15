@@ -28,4 +28,4 @@ This repository documents my personal solutions, lecture notes, and practice pro
 * **Editor & Environment:** Visual Studio Code, PowerShell, Git & GitHub
 
 ## Academic Honesty
-This repository is intended solely as a personal learning log and portfolio showcase. In accordance with [CS50's Academic Honesty policy](https://harvard.edu), please do not copy these solutions if you are currently enrolled in the course.# CS50's Introduction to Programming with Python (CS50P)
+This repository is intended solely as a personal learning log and portfolio showcase. In accordance with [CS50's Academic Honesty policy](https://cs50.harvard.edu/x/honesty/), please do not copy these solutions if you are currently enrolled in the course. CS50's Introduction to Programming with Python (CS50P)
